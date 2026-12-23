@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/mayank-prachi", "destination": "/", "permanent": false },
+    { "source": "/mayank-prachi/", "destination": "/", "permanent": false }
+  ]
+}
